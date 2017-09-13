@@ -5,5 +5,6 @@
 
 读写分离
 
-* [参考链接](http://zhangfengzhe.blog.51cto.com/8855103/1563032)
-* [参考链接](http://www.cnblogs.com/0zcl/p/7141459.html)
+* [部分细节](http://zhangfengzhe.blog.51cto.com/8855103/1563032)
+* [概略介绍](http://www.cnblogs.com/0zcl/p/7141459.html)
+* [官方介绍](https://dev.mysql.com/doc/refman/5.6/en/replication.html)
