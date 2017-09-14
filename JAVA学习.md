@@ -3,7 +3,7 @@ Welcome to the java_learning wiki!
 ### 进度 ###
 安装环境
 1. IntelliJ 2017 Untimate
-下载Zip版，按步骤解压。按解压目录下的Install-Windows-zip.txt操作
+[激活](http://blog.csdn.net/zhangwenwu2/article/details/54948959)
 2. virtual box
 3. source tree
 
