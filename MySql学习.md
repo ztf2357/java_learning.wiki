@@ -1,10 +1,10 @@
-#### mysql_mode ####
-参见 
+#### 配置 ####
+mysql_mode 
 * [sql_mode说明](https://segmentfault.com/a/1190000005936172)
 * [mysql的sql_mode合理设置](http://blog.csdn.net/wyzxg/article/details/8787878)
 
-读写分离
-
+#### 读写分离 ####
+ 
 * [部分细节](http://zhangfengzhe.blog.51cto.com/8855103/1563032)
 * [概略介绍](http://www.cnblogs.com/0zcl/p/7141459.html)
 * [官方介绍](https://dev.mysql.com/doc/refman/5.6/en/replication.html)
