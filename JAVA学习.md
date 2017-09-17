@@ -1,7 +1,7 @@
 Welcome to the java_learning wiki!
 ## 2017-9-17 学习进展更新 ##
 1. [代码](https://github.com/ztf2357/java_learning/blob/master/src/main/SequenceNumber.java)
-2. 执行时间 _422ms_
+2. 执行时间 _556ms_
 3. [执行结果](https://github.com/ztf2357/java_learning/blob/master/src/main/SequenceNumberOutput)
 
 ***
