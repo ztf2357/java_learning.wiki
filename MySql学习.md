@@ -1,4 +1,6 @@
 #### 配置 ####
+`SET PASSWORD FOR 'bob'@'%.example.org' = 'auth_string';`[密码修改](https://dev.mysql.com/doc/refman/5.7/en/set-password.html)
+
 mysql_mode 
 * [sql_mode说明](https://segmentfault.com/a/1190000005936172)
 * [mysql的sql_mode合理设置](http://blog.csdn.net/wyzxg/article/category/609247)
