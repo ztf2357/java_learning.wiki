@@ -1,4 +1,7 @@
 Welcome to the java_learning wiki!
+## 2917-09-23 学习进展更新 ##
+1.[Gradle教程](https://gradle.org/install/#manually)
+
 ## 2017-9-17 学习进展更新 ##
 1. [代码](https://github.com/ztf2357/java_learning/blob/master/src/main/SequenceNumber.java)
 2. 执行时间 _224ms_
