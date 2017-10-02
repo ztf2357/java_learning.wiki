@@ -20,9 +20,9 @@ Exception in thread "main" java.lang.NoClassDefFoundError: Lorg/eclipse/jetty/se
 
 
 ## 2017-9-17 学习进展更新 ##
-1. [代码](https://github.com/ztf2357/java_learning/blob/master/src/main/SequenceNumber.java)
+1. [代码](https://github.com/ztf2357/java_learning/blob/master/week2/src/main/SequenceNumber.java)
 2. 执行时间 _224ms_
-3. [执行结果](https://github.com/ztf2357/java_learning/blob/master/src/main/SequenceNumberOutput)
+3. [执行结果](https://github.com/ztf2357/java_learning/blob/master/week2/src/main/SequenceNumberOutput)
 
 ***
 
