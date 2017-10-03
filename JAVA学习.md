@@ -2,7 +2,7 @@ Welcome to the java_learning wiki!
 ## 2017-09-30 学习进度更新
 1. [lombok](http://blog.csdn.net/victor_cindy1/article/details/72772841)
 2. [代码](https://github.com/ztf2357/java_learning/tree/master/week4/src/main/java/com/beyondhost/week4)
-[参考](http://www.jb51.net/article/113131.htm)
+3. [参考](http://www.jb51.net/article/113131.htm)
 
 ## 2017-09-23 学习进展更新 ##
 1. [Gradle教程](https://gradle.org/install/#manually)
