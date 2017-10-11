@@ -3,10 +3,12 @@ Welcome to the java_learning wiki!
 1. 代码
 2. 参考网址
     1. [Bean Validation](http://a52071453.iteye.com/blog/2231929)
-## 2017-09-30 学习进度更新 ##
-1. [lombok](http://blog.csdn.net/victor_cindy1/article/details/72772841)
-2. [代码](https://github.com/ztf2357/java_learning/tree/master/week4/src/main/java/com/beyondhost/week4)
-3. [参考](http://www.jb51.net/article/113131.htm)
+    2. [Mybatis错误](http://blog.csdn.net/zengdeqing2012/article/details/46340357)
+## 2017-09-30 学习进度更新 ## 
+1. [代码](https://github.com/ztf2357/java_learning/tree/master/week4/src/main/java/com/beyondhost/week4)
+2. 参考
+    1. [builder模式](http://www.jb51.net/article/113131.htm)
+    2. [lombok](http://blog.csdn.net/victor_cindy1/article/details/72772841)
 
 ## 2017-09-23 学习进展更新 ##
 1. [Gradle教程](https://gradle.org/install/#manually)
