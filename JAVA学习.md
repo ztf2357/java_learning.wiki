@@ -1,6 +1,6 @@
 Welcome to the java_learning wiki!
-## 2017-10-09 学习进度更新 ##
-1. 代码
+## 2017-10-12 学习进度更新 ##
+1. [代码](https://github.com/ztf2357/java_learning/tree/master/week5/src)
 2. 参考网址
     1. [Bean Validation](http://a52071453.iteye.com/blog/2231929)； [Hibernate Validation版本问题](https://howtodoinjava.com/spring/spring-mvc/solved-java-lang-noclassdeffounderror-could-not-initialize-class-org-hibernate-validator-engine-configurationimpl/)
     2. [Mybatis错误](http://blog.csdn.net/zengdeqing2012/article/details/46340357);
