@@ -22,6 +22,14 @@ Welcome to the java_learning wiki!
 Exception in thread "main" java.lang.NoClassDefFoundError: Lorg/eclipse/jetty/server/session/HashSessionManager; 
 后面换成springboot内置插件后解决
 
+#### Gradle 内嵌容器代码 ####
+     
+`ext['jetty.version'] = '9.4.5.v20170502'`    
+`compile('org.springframework.boot:spring-boot-starter-web')`    
+`{`    
+     `exclude module:'spring-boot-starter-tomcat'`    
+`}`    
+
 
 ## 2017-9-17 学习进展更新 ##
 1. [代码](https://github.com/ztf2357/java_learning/blob/master/week2/src/main/SequenceNumber.java)
